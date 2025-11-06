@@ -1,0 +1,6 @@
+sources:
+  - name: silver
+    database: flight_project
+    schema: silver
+    tables:
+      - name: silver_data
